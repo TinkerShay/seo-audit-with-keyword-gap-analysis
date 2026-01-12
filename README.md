@@ -1,3 +1,17 @@
+# ⚡ 5-Minute Strategy Sprint: The "Gemini Gems" Advantage
+This analysis wasn't just "searched"—it was architected. Using the Gemini Gems framework, we’ve bypassed hours of manual research to deliver a high-level competitive landscape for a client in under 300 seconds.
+
+The "Gemini Gems" Logic
+By deploying a custom-configured SEO Strategist Gem, we utilized a specialized prompt architecture:
+
+Persona: Elite SEO Analyst with a focus on the Australian luxury & auction market.
+
+Context: Real-time 2026 SERP data and historical auction house performance.
+
+Task: Identify the "Big Three" direct rivals and categorize them by market intent.
+
+Result: Strategic clarity in a fraction of the time.
+
 # 🔍 Technical SEO & AEO Audit: Luxury Auction Sector
 ### Strategic Analysis & 2026 Growth Roadmap
 
