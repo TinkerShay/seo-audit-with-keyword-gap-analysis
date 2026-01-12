@@ -75,7 +75,5 @@ The strategic depth of this audit was powered by my private library of **AI Prom
 ---
 
 ## 🤝 Let's Connect
-I am looking for a role where I can deploy these technical frameworks to drive massive growth.
-
 [![Connect on LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shaiyaong/)
 
